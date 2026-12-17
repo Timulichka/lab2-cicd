@@ -8,3 +8,5 @@
 - `matrix.yml` — 3 ОС × Node.js 18/20/21 без Windows + 21 (8 завдань);
 - `deploy-template.yml` + `call-deploy.yml` — reusable workflow (workflow_call) і його виклик;
 - `conditional.yml` — завдання backend/frontend лише за змін у відповідних каталогах (dorny/paths-filter@v3).
+
+Гілка develop: розгортання у production для неї пропускається (if: github.ref == 'refs/heads/main').
